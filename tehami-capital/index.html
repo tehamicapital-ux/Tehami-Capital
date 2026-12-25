@@ -330,18 +330,18 @@ footer{border-top:1px solid var(--line);margin-top:35px;padding:28px 0 45px;colo
 <script>
 
 const holdings = [
-  {t:"MCK", n:"McKesson", v:25827.10, r:44.50, g:7952.04},
-  {t:"CAH", n:"Cardinal Health", v:25070.44, r:22.64, g:4626.03},
-  {t:"EHC", n:"Encompass Health", v:16679.74, r:-0.78, g:-129.55},
-  {t:"ENSG", n:"The Ensign Group", v:10282.03, r:6.02, g:584.22},
-  {t:"WM", n:"Waste Management", v:26137.39, r:16.31, g:3659.20},
-  {t:"RSG", n:"Republic Services", v:23244.77, r:20.20, g:3906.69},
-  {t:"WCN", n:"Waste Connections", v:12952.12, r:8.08, g:968.38},
-  {t:"WMT", n:"Walmart", v:25315.90, r:27.23, g:5418.11},
-  {t:"TJX", n:"TJX Companies", v:20011.62, r:-2.05, g:-418.72},
-  {t:"LIN", n:"Linde plc", v:17978.87, r:0.46, g:82.07},
-  {t:"V", n:"Visa", v:10199.46, r:0.37, g:37.43},
-  {t:"MA", n:"Mastercard", v:10168.86, r:0.07, g:6.84}
+  {t:"MCK", n:"McKesson", v:26388.94, r:47.63, g:8513.88},
+  {t:"CAH", n:"Cardinal Health", v:26231.38, r:28.31, g:5786.97},
+  {t:"ENSG", n:"The Ensign Group", v:10794.43, r:11.31, g:1096.62},
+  {t:"WM", n:"Waste Management", v:25947.06, r:15.43, g:3468.87},
+  {t:"RSG", n:"Republic Services", v:23233.29, r:20.14, g:3895.21},
+  {t:"CLH", n:"Clean Harbors", v:12604.68, r:0.00, g:0.00},
+  {t:"WMT", n:"Walmart", v:25102.32, r:26.16, g:5204.53},
+  {t:"TJX", n:"TJX Companies", v:20370.56, r:-0.29, g:-59.78},
+  {t:"LIN", n:"Linde plc", v:17636.70, r:-1.45, g:-260.10},
+  {t:"AZO", n:"AutoZone", v:15785.34, r:0.00, g:0.00},
+  {t:"V", n:"Visa", v:10414.88, r:2.49, g:252.85},
+  {t:"MA", n:"Mastercard", v:10337.72, r:1.73, g:175.70}
 ];
 
 const money=n=>n.toLocaleString("en-CA",{
@@ -354,7 +354,7 @@ const total=holdings.reduce((a,x)=>a+x.v,0);
 
 const unrealizedGain=holdings.reduce((a,x)=>a+x.g,0);
 
-const realizedGain = 19621.06;
+const realizedGain = 19218.05;
 
 const totalGain=unrealizedGain+realizedGain;
 
